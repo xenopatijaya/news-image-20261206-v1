@@ -192,17 +192,17 @@ def glyph(dr, kind, cx, cy, r, colour):
 
 LEAD_STORIES = [
     ("17 YEARS END AT 02:17", art_hood, "SUN 02:17 WIB", RED,
-     "A firing squad executed Nidal Hasan at 13:17 CST Sat \u2014 02:17 Sun in Jakarta. "
-     "Fourteen soldiers: 4 live, 9 blank, 1 in charge; 55 witnesses. First US military "
-     "execution since 1961, first firing squad since 1945. Sunday: families speak; Trump "
-     "calls it an \u201cact of justice\u201d.",
+     "Shots at 13:14 CST Sat; Nidal Hasan pronounced dead 13:17 \u2014 02:17 Sun in "
+     "Jakarta. Fourteen soldiers: 4 live, 9 blank, 1 in charge; ~55 witnesses. First "
+     "US military execution since 1961, first firing squad since 1945. Sunday: families "
+     "speak; Trump calls it an \u201cact of justice\u201d.",
      "Army · AP · WSJ"),
-    ("UKRAINE WAKES IN DARK", art_ukraine, "SUN · BLACKOUTS", NAVY,
+    ("UKRAINE WAKES IN THE DARK", art_ukraine, "SUN · BLACKOUTS", NAVY,
      "Saturday's strikes killed at least 12 (Reuters): Kyiv 2 dead, 17 injured; "
      "Zaporizhzhia 4; Balabyne 2. Kyiv said 25 cruise missiles were downed as 123 drones "
      "came; Kaniv dam targeted, road closed. Sunday: outage queues 1\u20133 round the clock "
      "in most regions (Ukrenergo).",
-     "Reuters · Ukrenergo · DSNS"),
+     "Reuters · Ukrenergo · National Police"),
     ("$40K IS THE SUNDAY TEST", art_bitcoin, "SUN 00:01Z", GOLD,
      "Bitcoin: $43,115 at 00:01Z Sunday (Binance via Finnhub); Saturday low $40,703 "
      "(Kraken). Week $60,474 \u2192 $43,176, \u221228.6%; crypto cap $1.65tn, \u221221.9%. Dormant "
@@ -212,7 +212,7 @@ LEAD_STORIES = [
 
 CARD_STORIES = [
     ("REKO DIQ: EIGHT EXECUTED", "mine", NAVY, "SAT\u2192SUN",
-     "The siege ends: 8 hostages killed \u2014 1 Australian, 2 South Africans, 5 Pakistanis incl. a serviceman; 7 militants killed, 14 wounded. Barrick shut the mine Sunday. BLF claimed it; Bugti blamed Fitna al Hindustan.",
+     "The siege ends: 8 hostages killed \u2014 1 Australian, 2 South Africans, 5 Pakistanis incl. a serviceman; 7 militants killed, 14 wounded. Barrick's mine stayed shut Sunday. BLF claimed it; Bugti blamed Fitna al Hindustan.",
      "CNN · Barrick"),
     ("GAMBIA COUNTS ITS MARBLES", "marble", TEAL, "SUN COUNT",
      "Voting ended Sat 17:00 GMT; Sunday is counting, final due Sunday night. 1,146,474 registered, 7 candidates, one round. November's poll (Barrow 37.9%, Darboe 24.2%) is a poll, not a result.",
@@ -221,13 +221,13 @@ CARD_STORIES = [
      "Sat: Farasan pier hit, limited damage, no casualties; Riyadh missile and drones intercepted. Coalition \u201cdecisive response\u201d struck a Sanaa fuel depot (Al Masirah). Houthis threaten Faisaliah Tower, Aramco.",
      "Reuters · Coalition"),
     ("600,000: MI6 COUNTS DEAD", "eye", NAVY, "SAT\u2192SUN",
-     "MI6 chief Metreweli, Doha Sat: 600,000+ Russian troops killed, 1.6m+ casualties, 50,000 a month \u2014 100,000 above September's UK estimate. Russia took 0.3% of Ukraine this year. Neither side publishes tolls.",
+     "MI6 chief Metreweli, Doha Sat: 600,000+ Russian troops killed, 1.6m+ casualties, ~50,000 killed/wounded a month \u2014 100,000 above September's UK estimate. Russia took just over 0.3% of Ukraine this year.",
      "CNN · AP"),
     ("GAZA: 103,630 TENTS FLOODED", "rain", TEAL, "SUN",
-     "Media office Sat: 103,630 tents flooded in 3 waves since Nov 7 (70,000 + 22,500 + 11,130 Fri\u2013Sat); 36,816 families, 220,000+ people. Twelve camps flooded Sat. WHO Fri: 570 meningitis cases since mid-Oct, 4\u00d7 last year.",
+     "Media office Sat: 103,630 tents flooded in 3 waves since Nov 7 (70,000 + 22,500 + 11,130 Fri\u2013Sat); 36,816 families, 220,000+ people. WHO Fri: 570 meningitis cases since mid-Oct, 4\u00d7 last year. More rain due Sunday.",
      "Gaza MO · WHO"),
     ("WHOSE MISSILE DOWNED F-16?", "jet", NAVY, "SUN INQUIRY",
-     "Fri: the F-16 ejected off Oman; a Corsair drone boat rescued the pilot, \u201cgood condition\u201d (CENTCOM). Sat dispute: a US official told CBS a SAM likely did it; Iran claimed US friendly fire. The IRGC boat claim is unverified (ISW).",
+     "Fri: F-16 pilot ejected off Oman; Corsair drone boat rescue, \u201cgood condition\u201d (CENTCOM). Sat dispute: a US official told CBS a SAM likely did it; Iran claimed US friendly fire. The IRGC boat claim is unverified (ISW).",
      "CENTCOM · CBS · ISW"),
     ("NVIDIA: 3 DAYS TO FILE", "chip", GOLD, "SUN CLOCK",
      "Fri NT 10-Q: \u201cmaterial weaknesses\u201d; prior control verdicts \u201cshould no longer be relied upon\u201d \u2014 statements not misstated, Nvidia said. Shares \u22127.81% Fri to $138.81. Extension ends Wed Dec 9.",
@@ -238,7 +238,7 @@ CARD_STORIES = [
     ("SUNDAY DOESN'T COUNT", "clock", RED, "SUN · EPSTEIN",
      "Epstein Act II: House 419\u20134 Tue, Senate unanimous Wed. Massie: presented Fri; Trump: \u201cnot sent to me yet\u201d. Ten days, Sundays excepted, ends Wed Dec 16 \u2014 today pauses the clock. Pocket-veto risk if House adjourns.",
      "Reuters · Massie"),
-    ("GAME 10: GUKESH MUST WIN", "chess", NAVY, "SUN 14:00Z",
+    ("GAME 10: GUKESH MUST CHASE", "chess", NAVY, "SUN 14:00Z",
      "Geneva today 15:00 CET: Gukesh (White) trails Sindarov 3\u00bd\u20135\u00bd. Sindarov needs 2 points from 5 games; Gukesh needs 2 wins just to level. Game 9 Fri drew in 41 moves; Sindarov missed a win. $2.5m fund, first to 7.5.",
      "FIDE · Chess.com"),
     ("LADAKH COUNTS TODAY", "ballot", TEAL, "SUN COUNT",
@@ -258,8 +258,8 @@ BRIEF_LINES = [
     ("FRI", "Waltz picked; starts Jan 1"),
     ("FRI", "Trump: $1.5tn defence ask"),
     ("FRI", "Jobs \u22126k; Fed hike priced 94.6%"),
-    ("FRI", "Fujian toll settles at 26"),
-    ("FRI", "Tunisia boat: 23 dead"),
+    ("SAT", "Fujian toll settles at 26"),
+    ("FRI", "Tunisia boat: 23+ dead"),
     ("FRI", "Papua toll 62; 11,111 fled"),
     ("THU", "El Ni\u00f1o strongest since 1950 (WMO)"),
     ("WED", "Henna: India joins UNESCO list"),
@@ -273,7 +273,7 @@ BRIEF_LINES = [
 ]
 
 REDATED = [
-    "Fort Hood: Sat 13:17 CST, not Sun US",
+    "Fort Hood: shot Sat 13:14 CST",
     "Fujian fire: Fri 23:50; toll Sat",
     "Reko Diq attack: Fri night\u2013Sat",
     "Gambia vote: Sat; Sun = counting",
@@ -338,7 +338,7 @@ def build():
         dr.rectangle([x, lead_y, x + lead_w, lead_y + lead_h], fill=CARD, outline=RULE, width=1)
         art(dr, x + 6, lead_y + 6, lead_w - 12, 88)
         pill(dr, x + 8, lead_y + 100, tag, colour)
-        head_font = face(F_SERIF_B, 18)
+        head_font = face(F_SERIF_B, 16)
         assert dr.textlength(head, font=head_font) <= lead_w - 14, head
         dr.text((x + 8, lead_y + 120), head, font=head_font, fill=INK)
         para(dr, x + 8, lead_y + 148, body, face(F_SANS, 11.5), lead_w - 16, 14.5, cap=6)
